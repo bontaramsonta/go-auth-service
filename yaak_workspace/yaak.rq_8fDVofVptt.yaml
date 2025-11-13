@@ -1,0 +1,19 @@
+type: http_request
+model: http_request
+id: rq_8fDVofVptt
+createdAt: 2025-11-11T16:55:53.867877
+updatedAt: 2025-11-13T19:33:19.843032
+workspaceId: wk_gLekgfTQmU
+folderId: null
+authentication:
+  token: ${[ response.body.path(request='rq_uLJAt7xLTv', path=b64'JC50b2tlbg', behavior='ttl', ttl='5') ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: profile
+sortPriority: -1762879975401.999
+url: ${[ host ]}/profile
+urlParameters: []

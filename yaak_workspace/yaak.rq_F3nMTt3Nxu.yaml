@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_F3nMTt3Nxu
+createdAt: 2025-11-11T16:52:55.404835
+updatedAt: 2025-11-11T16:55:20.362067
+workspaceId: wk_gLekgfTQmU
+folderId: null
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: health
+sortPriority: -1762879975402.0
+url: ${[ host ]}/health
+urlParameters: []

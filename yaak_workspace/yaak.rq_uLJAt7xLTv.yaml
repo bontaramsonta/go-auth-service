@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_uLJAt7xLTv
+createdAt: 2025-11-11T16:55:28.744767
+updatedAt: 2025-11-13T19:31:03.067463
+workspaceId: wk_gLekgfTQmU
+folderId: null
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "email": "user@example.com",
+      "password": "mypassword"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: aXDBaIrwCr
+method: POST
+name: login
+sortPriority: -1762879975401.999
+url: ${[ host ]}/login
+urlParameters: []

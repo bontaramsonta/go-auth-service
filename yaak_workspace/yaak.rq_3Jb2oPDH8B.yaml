@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_3Jb2oPDH8B
+createdAt: 2025-11-13T19:28:12.663715
+updatedAt: 2025-11-13T19:30:06.153416
+workspaceId: wk_gLekgfTQmU
+folderId: null
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "email": "user@example.com",
+      "password": "mypassword"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+method: POST
+name: signup
+sortPriority: 0.0
+url: ${[host]}/signup
+urlParameters: []

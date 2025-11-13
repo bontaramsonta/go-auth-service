@@ -1,0 +1,14 @@
+type: workspace
+model: workspace
+id: wk_gLekgfTQmU
+createdAt: 2025-11-11T16:47:31.981595
+updatedAt: 2025-11-11T16:47:31.981596
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: go-auth-service
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0

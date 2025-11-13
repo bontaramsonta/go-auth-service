@@ -1,4 +1,4 @@
-module github.com/bontaramsonta/auth-service
+module auth-service
 
 go 1.25.3
 

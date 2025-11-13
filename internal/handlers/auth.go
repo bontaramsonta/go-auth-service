@@ -1,8 +1,8 @@
 package handlers
 
 import (
-	"github.com/bontaramsonta/auth-service/internal/jwt"
-	"github.com/bontaramsonta/auth-service/internal/models"
+	"auth-service/internal/jwt"
+	"auth-service/internal/models"
 
 	"github.com/gofiber/fiber/v2"
 )

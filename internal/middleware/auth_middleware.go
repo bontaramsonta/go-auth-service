@@ -3,7 +3,8 @@ package middleware
 import (
 	"strings"
 
-	"github.com/bontaramsonta/auth-service/internal/jwt"
+	"auth-service/internal/jwt"
+
 	"github.com/gofiber/fiber/v2"
 )
 

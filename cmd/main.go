@@ -5,10 +5,11 @@ import (
 
 	"github.com/gofiber/fiber/v2"
 
-	"github.com/bontaramsonta/auth-service/internal/handlers"
-	"github.com/bontaramsonta/auth-service/internal/jwt"
-	"github.com/bontaramsonta/auth-service/internal/middleware"
-	"github.com/bontaramsonta/auth-service/internal/redis"
+	"auth-service/internal/handlers"
+	"auth-service/internal/jwt"
+	"auth-service/internal/middleware"
+	"auth-service/internal/redis"
+
 	"github.com/joho/godotenv"
 )
 

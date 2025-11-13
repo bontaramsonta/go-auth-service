@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/bontaramsonta/auth-service/internal/redis"
+	"auth-service/internal/redis"
 
 	"golang.org/x/crypto/bcrypt"
 )
